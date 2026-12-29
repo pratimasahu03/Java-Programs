@@ -3,16 +3,15 @@ import java.util.Scanner;
 public class Main {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
-        System.out.print("Enter the num : ");
-        int N = sc.nextInt();
+        System.out.print("Enter the Age : ");
+        int age = sc.nextInt();
 
-        int count = 0;
-        for (int D = 1; D <= N; D++) {
-            if (N % D == 0) {
-                count++;
-            }
+        if (age >= 18) {
+            System.out.println("You are Eligible for voting");
+        } else {
+            System.out.println("You are not Eligible for voting");
         }
-        System.out.println(N + " Total Divisiors are : " + count);
+
         sc.close();
     }
 }
